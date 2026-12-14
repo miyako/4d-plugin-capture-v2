@@ -2,7 +2,7 @@ name: ownership
 
 on:
   push:
-    branches: [master, miyako-capture-v2-ownership-audit]
+    branches: [main, miyako-capture-v2-ownership-audit]
     paths:
       - '4DPlugin-Capture.cpp'
       - '4DPlugin-Capture.h'
@@ -11,7 +11,7 @@ on:
       - 'tests/ownership/**'
       - '.github/workflows/ownership.yml'
   pull_request:
-    branches: [master]
+    branches: [main]
     paths:
       - '4DPlugin-Capture.cpp'
       - '4DPlugin-Capture.h'
